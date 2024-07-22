@@ -1,0 +1,1 @@
+A Supply is a resource bucket that can be filled. It has a minimum, 0, and a maximum, which is chosen based on the material and can be upgraded. A Supply cannot go below 0, and it cannot go above its maximum for any reason.
